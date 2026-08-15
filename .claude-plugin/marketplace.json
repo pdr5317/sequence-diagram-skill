@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sequence-diagram-skill",
+  "description": "A Claude Code skill for generating UML sequence diagrams as PNG or SVG.",
+  "owner": {
+    "name": "pdr5317"
+  },
+  "metadata": {
+    "description": "Text-to-sequence-diagram rendering via sequencediagram.org",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "sequence-diagram",
+      "description": "Render UML sequence diagrams to PNG/SVG from a compact text DSL via sequencediagram.org's client-side JS API. Includes the full DSL reference and a batch-capable Playwright renderer.",
+      "category": "productivity",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}

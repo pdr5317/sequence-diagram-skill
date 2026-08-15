@@ -1,0 +1,12 @@
+{
+  "name": "sequence-diagram",
+  "description": "Render UML sequence diagrams to PNG/SVG from a compact text DSL, using sequencediagram.org's client-side JavaScript API driven by headless Chromium. No REST API and no account required; diagram source never leaves the local browser context.",
+  "version": "1.0.0",
+  "author": {
+    "name": "pdr5317"
+  },
+  "homepage": "https://github.com/pdr5317/sequence-diagram-skill",
+  "repository": "https://github.com/pdr5317/sequence-diagram-skill",
+  "license": "MIT",
+  "keywords": ["sequence-diagram", "uml", "diagram", "svg", "png", "documentation", "playwright"]
+}
